@@ -1,0 +1,18 @@
+# Runtime-зависимости Music Downloader
+# Установка: pip install -r requirements.txt
+# Дополнительно требуется FFmpeg в PATH (https://ffmpeg.org/download.html)
+
+# HTTP-клиент (прямая загрузка треков и обложек с Яндекс.Музыки)
+requests>=2.31,<3
+
+# Работа с тегами: ID3 (mp3), MP4/M4A, FLAC
+mutagen>=1.47,<2
+
+# Клиент API Яндекс.Музыки
+yandex-music>=2.1,<3
+
+# Загрузчик Spotify (вызывается как внешняя CLI-утилита `spotdl`)
+spotdl>=4.2,<5
+
+# Загрузчик SoundCloud (вызывается как внешняя CLI-утилита `scdl`)
+scdl>=2.7,<3
