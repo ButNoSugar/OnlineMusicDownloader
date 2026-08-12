@@ -1,0 +1,15 @@
+# Зависимости для разработки и сборки
+-r requirements.txt
+
+# Тесты
+pytest>=8.0
+pytest-cov>=5.0
+responses>=0.25          # мокирование requests в тестах
+
+# Качество кода
+ruff>=0.6                # линтер + форматтер
+mypy>=1.11               # статическая типизация
+types-requests>=2.31
+
+# Сборка исполняемого файла (Downloader.spec)
+pyinstaller>=6.6
